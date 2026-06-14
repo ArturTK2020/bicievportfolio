@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+}
+
+header{
+    background-image: linear-gradient(to right, #061F70, #4186D3, #1729B0);
+    font-size: 35px;
+    padding: 15px;
+}
+
+
+header a{
+   color: whitesmoke;
+   text-decoration: none;
+}
+
+.name{
+    color: #DCDCDC;
+    text-shadow: 5px 5px 5px #061F70,
+                5px 5px 5px #4186D3,
+                5px 5px 5px #1729B0;
+    left:260px ;
+    position: relative;
+}
+
+
+footer{
+    background-image: linear-gradient(to right, #061F70, #4186D3, #1729B0);
+    font-size: 35px;
+    padding: 15px;
+} 
+
+.top{
+  text-decoration: none ;  
+  color: #DCDCDC; 
+  background-image: linear-gradient(to right, #061F70, #4186D3, #1729B0);
+  width: 100px;
+  position: relative;
+  left: 335px;
+  font-size: 25px;
+  padding:8px;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+
+
+.pict{
+  margin-top:45px ;  
+}
+
+
+.mch{
+   margin-left: 100px;
+   margin-right:60px ; 
+}
